@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mitra Mobilindo - Jual Mobil</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+header {
+  background: #151515;
+  color: white;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: gold;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.hero {
+  background: linear-gradient(#0008,#0008),
+  url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1200');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 150px 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: inline-block;
+  background: gold;
+  color: black;
+  padding: 12px 25px;
+  margin-top: 20px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.container {
+  padding: 50px 8%;
+  text-align: center;
+}
+
+.mobil {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,
+  minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px #0002;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.card h3 {
+  margin: 15px 0;
+}
+
+.harga {
+  color: #b18b00;
+  font-weight: bold;
+}
+
+footer {
+  background: #151515;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+.tentang{
+  text-align: center;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+.pertama{
+  padding-left: 50px;
+  padding-right: 50px;
+  padding-bottom: 35px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Mitra Mobilindo</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#mobil">Katalog</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>Temukan Mobil Impianmu</h1>
+  <p>Mobil berkualitas dengan harga terbaik</p>
+  <a href="#mobil" class="btn">Lihat Mobil</a>
+</section>
+
+<section class="tentang" id="about">
+ <h1 class="pertama" id="about">About</h1>
+<div>Mitra mobilindo adalah dealer resmi mobil baru toyota,honda,Mitsubishi di Pekalongan yang berkomitmen menghadirkan pengalaman kepemilikan kendaraan yang nyaman, modern, dan memuaskan.
+Kami menyediakan berbagai lini produk terbaru dengan teknologi terkini, mulai dari mobil keluarga, SUV tangguh, hingga kendaraan listrik dan niaga. Didukung oleh tim konsultan penjualan yang ramah serta layanan purnajual (bengkel resmi & suku cadang) yang lengkap, kami siap mendampingi setiap langkah perjalanan Anda.
+Keunggulan Kami:</div>
+<br>
+<ul style="text-align: center;">
+  <li>Unit 100% Baru & Bergaransi Resmi: Jaminan garansi pabrikan penuh dan gratis biaya jasa servis berkala</li>
+  <li>Promo & Pembiayaan Terbaik: Pilihan paket kredit dengan DP ringan, bunga kompetitif, dan proses persetujuan cepat</li>
+  <li>Layanan One-Stop Solution: Mulai dari konsultasi unit, test drive ke rumah, tukar tambah mobil lama, hingga layanan booking service</li>
+</ul>
+
+<section class="container" id="mobil">
+  <h2>Koleksi Mobil Kami</h2>
+
+  <div class="mobil">
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOTTP_I4azzS9Vw6-DFuFt-2lczoL5yUwNwDM06eoFXQ&s">
+      <h3>Toyota Avanza</h3>
+      <p class="harga">Rp250.000.000</p>
+      <a href="#kontak" class="btn">Beli Sekarang</a>
+    </div>
+
+    <div class="card">
+      <img src="https://cdn-jk01.kabaroto.com/media/f8/62/a3/f862a3a2f5512cd9df6d20a1650167c5.jpg">
+      <h3>Honda Civic</h3>
+      <p class="harga">Rp400.000.000</p>
+      <a href="#kontak" class="btn">Beli Sekarang</a>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPEE_TJ19C5gIxNRbCdgtzCP1ZUwPQSmVdGxOXXOFB5w&s=10">
+      <h3>Mitsubishi Pajero</h3>
+      <p class="harga">Rp550.000.000</p>
+      <a href="#kontak" class="btn">Beli Sekarang</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="container" id="kontak">
+  <h2>Hubungi Kami</h2>
+  <p>Ingin membeli mobil? Hubungi kami sekarang!</p>
+  <a href="https://wa.me/6285643063228"
+     class="btn">WhatsApp</a>
+</section>
+
+<footer>
+  <p> &copy; 2026 Mitra Mobilindo Cars. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
